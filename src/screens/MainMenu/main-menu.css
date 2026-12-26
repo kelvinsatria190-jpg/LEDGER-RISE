@@ -1,0 +1,220 @@
+.main-menu {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  min-height: 620px;
+  min-height: min(780px, calc(100vh - 90px));
+  place-items: center;
+  overflow: hidden;
+  padding: 48px 20px 32px;
+  background:
+    radial-gradient(ellipse at 50% 38%, #1c3048 0%, transparent 48%),
+    linear-gradient(160deg, #0b1423 0%, #080d18 65%, #060a12 100%);
+}
+
+.main-menu__background-grid {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  opacity: 0.2;
+  background-image:
+    linear-gradient(#8da5bd12 1px, transparent 1px),
+    linear-gradient(90deg, #8da5bd12 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: linear-gradient(to bottom, transparent, black 25%, black 75%, transparent);
+}
+
+.main-menu__glow {
+  position: absolute;
+  z-index: -1;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+.main-menu__glow--gold {
+  top: 10%;
+  left: -150px;
+  background: #d7b56d20;
+}
+
+.main-menu__glow--blue {
+  right: -150px;
+  bottom: 8%;
+  background: #398bd52b;
+}
+
+.main-menu__content {
+  width: min(100%, 440px);
+  text-align: center;
+  animation: menu-enter 700ms ease both;
+}
+
+.main-menu__eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--color-text-muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+}
+
+.main-menu__eyebrow-line {
+  width: 24px;
+  height: 1px;
+  background: var(--border-gold);
+}
+
+.main-menu__brand {
+  margin: 36px 0 26px;
+}
+
+.main-menu__brand-mark {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  margin: 0 auto 16px;
+  border: 1px solid var(--color-gold);
+  border-radius: 16px 5px 16px 5px;
+  background: linear-gradient(145deg, #d7b56d22, #d7b56d05);
+  box-shadow: var(--glow-gold);
+  color: var(--color-gold-light);
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.main-menu__brand h1 {
+  margin: 0;
+  color: #f5f0e5;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(48px, 13vw, 76px);
+  font-weight: 500;
+  letter-spacing: 9px;
+  line-height: 1.1;
+  text-shadow: 0 4px 35px #d7b56d25;
+}
+
+.main-menu__brand p {
+  margin: 12px 0 0;
+  color: var(--color-gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.main-menu__divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto 28px;
+}
+
+.main-menu__divider > span:not(.main-menu__divider-diamond) {
+  width: 65px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-gold));
+}
+
+.main-menu__divider > span:last-child {
+  transform: rotate(180deg);
+}
+
+.main-menu__divider-diamond {
+  color: var(--color-gold);
+  font-size: 9px;
+}
+
+.main-menu__panel {
+  text-align: left;
+}
+
+.main-menu__panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+  color: var(--color-text-muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.main-menu__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--color-success);
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.main-menu__status i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-success);
+  box-shadow: 0 0 10px var(--color-success);
+}
+
+.main-menu__actions {
+  display: grid;
+  gap: 12px;
+}
+
+.main-menu__error {
+  margin: 16px 0 0;
+  color: var(--color-danger);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.main-menu__footer {
+  display: grid;
+  gap: 8px;
+  margin-top: 28px;
+  color: var(--color-text-muted);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+}
+
+@keyframes menu-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .main-menu {
+    min-height: 570px;
+    padding-inline: 16px;
+  }
+
+  .main-menu__brand h1 {
+    letter-spacing: 6px;
+  }
+
+  .main-menu__eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .main-menu__content {
+    animation: none;
+  }
+}

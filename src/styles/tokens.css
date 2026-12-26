@@ -1,0 +1,45 @@
+:root {
+  /* BRAND COLORS */
+  --color-bg: #080d18;
+  --color-bg-soft: #0d1727;
+  --color-panel: #111e30;
+  --color-panel-light: #182a40;
+
+  --color-gold: #d7b56d;
+  --color-gold-light: #f2dba5;
+  --color-blue: #56a8e8;
+  --color-blue-glow: #56a8e855;
+
+  /* TEXT */
+  --color-text: #f3f4f6;
+  --color-text-soft: #aab6c5;
+  --color-text-muted: #718096;
+
+  /* STATUS */
+  --color-success: #78d6a0;
+  --color-danger: #ff8585;
+  --color-warning: #f0c674;
+
+  /* BORDERS & EFFECTS */
+  --border-subtle: #ffffff12;
+  --border-gold: #d7b56d55;
+  --shadow-panel: 0 18px 50px #00000055;
+  --glow-gold: 0 0 24px #d7b56d25;
+
+  /* SHAPE */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+
+  /* SPACING */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* MOTION */
+  --transition-fast: 160ms ease;
+  --transition-normal: 260ms ease;
+}
