@@ -6,6 +6,7 @@ type DashboardScreenProps = {
   mission: Mission
   missionCompleted: boolean
   onStartMission: () => void
+  onOpenQuestJournal: () => void
   onMainMenu: () => void
 }
 
@@ -14,6 +15,7 @@ function DashboardScreen({
   mission,
   missionCompleted,
   onStartMission,
+  onOpenQuestJournal,
   onMainMenu,
 }: DashboardScreenProps) {
   return (
@@ -48,6 +50,7 @@ function DashboardScreen({
         </button>
       </div>
 
+      <button onClick={onOpenQuestJournal}>QUEST JOURNAL</button>
       <button onClick={onMainMenu}>MAIN MENU</button>
     </section>
   )

@@ -118,3 +118,93 @@
     transition: none;
   }
 }
+
+/* INVESTIGATION SYSTEM */
+
+.investigation-screen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.investigation-record {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.investigation-record div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.investigation-record span {
+  color: var(--color-text-soft);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.investigation-record strong {
+  color: var(--color-text);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.investigation-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.investigation-documents,
+.investigation-options {
+  display: grid;
+  gap: 12px;
+}
+
+.investigation-document-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.investigation-document-heading strong {
+  color: var(--color-text);
+  font-size: 14px;
+}
+
+.investigation-status {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.investigation-status--available {
+  color: #74cba0;
+}
+
+.investigation-status--missing {
+  color: var(--color-gold-light);
+}
+
+.investigation-options .game-button {
+  justify-content: flex-start;
+  text-align: left;
+  line-height: 1.5;
+  letter-spacing: 0.5px;
+  text-transform: none;
+  white-space: normal;
+  height: auto;
+  min-height: 52px;
+  padding-block: 12px;
+}
+
+@media (max-width: 380px) {
+  .investigation-record {
+    grid-template-columns: 1fr;
+  }
+}
